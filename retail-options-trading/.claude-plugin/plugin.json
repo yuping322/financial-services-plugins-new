@@ -1,0 +1,8 @@
+{
+  "name": "retail-options-trading",
+  "version": "0.1.0",
+  "description": "Retail options workflows: low-frequency ETF put credit spreads with strict risk controls and preview-only broker automation",
+  "author": {
+    "name": "Codex Automation"
+  }
+}

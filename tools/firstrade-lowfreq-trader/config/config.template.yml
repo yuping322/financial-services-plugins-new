@@ -1,0 +1,46 @@
+# Copy to config/config.yml (do NOT commit config.yml)
+
+timezone: Asia/Shanghai
+
+gmail:
+  credentials_json_path: "/absolute/path/to/gmail_oauth_client_secret.json"
+  token_path: "state/gmail_token.json"
+  queries:
+    themarketmemo:
+      query: 'from:themarketmemo@creator.patreon.com newer_than:3d'
+    laolei:
+      query: 'newer_than:7d (from:themarketmemo@creator.patreon.com OR from:patreon.com) subject:(交易筆記 OR "組合調倉記錄")'
+    optionsdaily:
+      query: 'newer_than:7d from:optionsdaily'
+
+universe:
+  allowed_underlyings: ["QQQ", "SPY", "IWM", "VNQ"]
+  blocked_keywords:
+    - "NVDA"
+    - "TSM"
+    - "SOXX"
+    - "SMH"
+    - "semiconductor"
+    - "半导体"
+
+strategy:
+  dte_min: 30
+  dte_max: 45
+  delta_short_put_min: 0.15
+  delta_short_put_max: 0.25
+  width_usd: 5
+  order_type: "LIMIT"
+  min_credit: 0.30
+
+risk:
+  max_trades_per_week: 2
+  max_loss_pct_nav: 0.01
+  nav_source: "manual" # auto_from_broker | manual
+  manual_nav_usd: 10000
+
+firstrade:
+  base_url: "https://www.firstrade.com/"
+  username_env_var: "FIRSTRADE_USERNAME"
+  password_env_var: "FIRSTRADE_PASSWORD"
+  storage_state_path: "state/firstrade_storage_state.json"
+

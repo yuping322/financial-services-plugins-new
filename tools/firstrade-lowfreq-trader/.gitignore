@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# User config (copy from template)
+config/config.yml
+
+# Runtime state
+state/
+*.sqlite3
+*.db
+*.log
+
+# Gmail token
+token.json
+*.token.json
+*.credentials.json
+
+# Playwright
+storage_state.json
+playwright-report/
+test-results/
+trace.zip
+screenshots/
+
