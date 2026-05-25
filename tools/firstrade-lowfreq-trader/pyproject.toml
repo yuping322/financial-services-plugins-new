@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firstrade-lowfreq-trader"
+version = "0.1.0"
+description = "Low-frequency ETF put credit spread planner + Firstrade Playwright order prefill (preview-only)."
+requires-python = ">=3.9"
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+ftlt = "firstrade_lowfreq_trader.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

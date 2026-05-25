@@ -38,6 +38,11 @@
       "name": "sp-global",
       "source": "./partner-built/spglobal",
       "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries"
+    },
+    {
+      "name": "retail-options-trading",
+      "source": "./retail-options-trading",
+      "description": "Retail options workflows: low-frequency ETF put credit spreads with strict risk controls and preview-only broker automation"
     }
   ]
 }
